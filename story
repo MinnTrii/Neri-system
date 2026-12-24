@@ -200,7 +200,7 @@
 {
   "id": "str000010",
   "title": "Hoa Thơm Kiêu Hãnh",
-  "cover": "https://upload.wikimedia.org/wikipedia/vi/9/9d/Kaoru_Hana_wa_Rin_to_Saku_Volume_1.jpg?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+  "cover": "https://www.nxbtre.com.vn/Images/Book/nxbtre_thumb_10482025_024846.jpg",
   "type": "manga",
   "genres": [
     "romance",
@@ -310,7 +310,7 @@
 {
   "id": "str000015",
   "title": "Hoa Thơm Kiêu Hãnh",
-  "cover": "https://upload.wikimedia.org/wikipedia/vi/9/9d/Kaoru_Hana_wa_Rin_to_Saku_Volume_1.jpg?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+  "cover": "https://www.nxbtre.com.vn/Images/Book/nxbtre_full_19082026_090859.jpg",
   "type": "manga",
   "genres": [
     "romance",
